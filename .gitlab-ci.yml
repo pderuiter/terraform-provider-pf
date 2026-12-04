@@ -41,7 +41,7 @@ variables:
   GO_MAIN_PACKAGE: "."
   BUILD_PLATFORMS: "linux/amd64,darwin/arm64,openbsd/amd64"
   BASE_GO_VERSION: "1.2.0"
-  TF_VERSION_LATEST: "1.17.1"
+  TF_VERSION_LATEST: "1.17.3"
   # Vault: JWT role of the release jobs (terragrunt-live prd/security/
   # vault-jwt-auth). Its own variable: the wbyc group variable VAULT_AUTH_ROLE
   # would override a YAML VAULT_AUTH_ROLE.
@@ -100,7 +100,7 @@ test:acceptance:
   stage: test
   parallel:
     matrix:
-      - TF_VERSION: ["1.13.5", "1.17.1"]
+      - TF_VERSION: ["1.13.5", "1.17.3"]
   script:
     - export TF_ACC_TERRAFORM_PATH="$(scripts/install-terraform.sh)"
     - TF_ACC=1 go test ./internal/provider/ -v -count=1 -timeout 30m 2>&1 | tee test-output.txt
