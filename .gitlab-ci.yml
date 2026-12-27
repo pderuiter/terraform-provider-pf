@@ -40,7 +40,7 @@ variables:
   APP_NAME: "terraform-provider-pf"
   GO_MAIN_PACKAGE: "."
   BUILD_PLATFORMS: "linux/amd64,darwin/arm64,openbsd/amd64"
-  BASE_GO_VERSION: "1.2.0"
+  BASE_GO_VERSION: "1.4.0"
   TF_VERSION_LATEST: "1.17.3"
   # Vault: JWT role of the release jobs (terragrunt-live prd/security/
   # vault-jwt-auth). Its own variable: the wbyc group variable VAULT_AUTH_ROLE
